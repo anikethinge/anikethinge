@@ -1,33 +1,26 @@
 ### Hi, I'm Aniket Hinge
 
-First-year B.Tech CSE ('30) student based in **Bengaluru, India**, focused on systems engineering and open-source infrastructure across **Python, Go, TypeScript, Docker, and Kubernetes/Helm**.
+Backend developer & open-source contributor building reliable systems in **Go**, **Python**, and **TypeScript**.  
+Currently pursuing B.Tech CSE '30 in Bengaluru, India.
 
 ---
 
-### Featured Projects
-
-| Project | Stack | Highlights & Links |
-| :--- | :--- | :--- |
-| **[OmniComplete (`autocomplete-capsule`)](https://github.com/anikethinge/autocomplete-capsule)** | JavaScript, Node.js, Electron, Swift | Offline-first Pure-English autocomplete & next-word prediction engine across Chrome MV3 Extension, Web Studio REST API, and macOS HUD · [v1.0.0 Release](https://github.com/anikethinge/autocomplete-capsule/releases/tag/v1.0.0) |
-| **[EventPass (`OJT-international`)](https://github.com/anikethinge/OJT-international)** | JavaScript, Web | Liquid Glass Event Pass & Campus Check-In Portal · [Live Demo](https://anikethinge.github.io/OJT-international/) |
-
----
-
-### Selected Open Source Contributions (Merged)
-
-| Project | Stack / Domain | Merged PR(s) | Summary |
-| :--- | :--- | :--- | :--- |
-| **sktime / skpro** | Python · Probabilistic ML | [#1301](https://github.com/sktime/skpro/pull/1301), [#1302](https://github.com/sktime/skpro/pull/1302), [#1306](https://github.com/sktime/skpro/pull/1306) | Added executable docstring examples & enabled doctests for `AFTLogNormal`, `AFTWeibull`, and `CoxPH` (listed in `skpro` release contributors) |
-| **Cozystack** | Kubernetes · Helm | [#5331](https://github.com/cozystack/cozystack/pull/5331) | Removed circular Cilium dependency from the `coredns` HelmRelease |
-| **Unikraft / KraftKit** | Go · Unikernel CLI | [#2994](https://github.com/unikraft/kraftkit/pull/2994) | Fixed `Filter` condition and nil panics in `unikraft/target` with unit tests |
-| **BOMHort** | Go · Kubernetes SBOM | [#772](https://github.com/seebom-labs/BOMHort/pull/772), [#841](https://github.com/seebom-labs/BOMHort/pull/841) | Fixed transient failure caching in GitHub license/metadata caches & 401 handling |
-| **MVT / androidqf** | Go · Digital Forensics | [#147](https://github.com/mvt-project/androidqf/pull/147) | Restricted file hashing to regular files to prevent collector hangs on FIFOs/devices |
-| **Shopstr** | TypeScript · Nostr/Cashu | [#657](https://github.com/shopstr-eng/shopstr/pull/657), [#799](https://github.com/shopstr-eng/shopstr/pull/799), [#815](https://github.com/shopstr-eng/shopstr/pull/815), [#907](https://github.com/shopstr-eng/shopstr/pull/907) | Hardened Cashu mint & OG preview SSRF/IPv6 checks, MCP claim validation, and wallet deps |
-| **Rancher / RKE2** | Kubernetes · Helm | [#1365](https://github.com/rancher/rke2-charts/pull/1365) | Updated `rke2-traefik` Helm chart to `42.4.0` |
+#### Selected Open-Source Work
+- **[shopstr-eng/shopstr](https://github.com/shopstr-eng/shopstr/pulls?q=is%3Apr+author%3Aanikethinge+is%3Amerged)** *(TypeScript / PostgreSQL / Nostr / Cashu)* — 5 merged PRs covering DB row leases (replacing session advisory locks), `og-preview` SSRF/IPv6/timeout hardening ([#799](https://github.com/shopstr-eng/shopstr/pull/799)), and `ISSUED` claim-age clock-skew fixes ([#815](https://github.com/shopstr-eng/shopstr/pull/815)).
+- **[seebom-labs/BOMHort](https://github.com/seebom-labs/BOMHort/pulls?q=is%3Apr+author%3Aanikethinge)** *(Go)* — Fixed transient failure caching in GitHub license/metadata resolvers and filed resolver bug reports.
+- **[sktime/skpro](https://github.com/sktime/skpro/pulls?q=is%3Apr+author%3Aanikethinge)** *(Python)* — Active contributor working on probabilistic ML edge cases, estimators, and test coverage.
+- **[coredns/caddy](https://github.com/coredns/caddy/pull/18)** *(Go)* — Upstream open-source patch (PR #18).
 
 ---
 
-### Active PRs Under Review
+#### Featured Projects
+- **[OmniComplete](https://github.com/anikethinge/autocomplete-capsule)** — Offline Chrome Manifest V3 autocomplete extension powered by a 55,000+ word dictionary.
+- **[EventPass](https://github.com/anikethinge/OJT-international)** — Full-stack event registration & QR check-in platform (Node.js, Express, Supabase PostgreSQL) · [Live](https://eventpass-peach.vercel.app/).
 
-- **sktime/skpro (Python):** [skpro#1405](https://github.com/sktime/skpro/pull/1405) (tuning/evaluate scoring fix), [skpro#1383](https://github.com/sktime/skpro/pull/1383) (NGBoostRegressor `df`/`TFixedDf`), [skpro#1312](https://github.com/sktime/skpro/pull/1312) (`deep_equals` sklearn support)
-- **Cloud-Native / Go:** [coredns/caddy#18](https://github.com/coredns/caddy/pull/18), [unikraft/kraftkit#2995](https://github.com/unikraft/kraftkit/pull/2995), [unikraft/kraftkit#2996](https://github.com/unikraft/kraftkit/pull/2996), [open-telemetry/opentelemetry-collector-contrib#53583](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53583)
+---
+
+#### Stack & Links
+**Languages:** Python · Go · TypeScript · JavaScript · SQL  
+**Focus:** Backend Systems · Security Hardening · Caching & Concurrency · Open-Source Infrastructure  
+
+[LinkedIn](https://www.linkedin.com/in/aniket-hinge-8b1406403) · [Email](mailto:ahinge2008@gmail.com)
